@@ -4,10 +4,7 @@
 
 ## Background
 
-[Write 4 to 6 sentences in your own words: why the outer membrane
-makes Gram-negative bacteria hard to treat; how porins (OmpF, OmpC)
-let some antibiotics in; how the AcrAB-TolC efflux system pumps them
-out; and how regulators like MarA change both.]
+Gram-negative bacteria have an outer membrane that Gram-positive bacteria lack, and it acts as a selective filter that reduces antibiotic entry. The outer half of this membrane is made of lipopolysaccharide (LPS), which has three parts: lipid A, the core oligosaccharide and the O-antigen. Lipid A gives the membrane a hydrophobic, tightly packed character, so most antibiotics must enter through water-filled protein channels called porins, such as OmpF and OmpC. Whether a drug gets in depends on its size, charge, polarity and shape. Once inside, antibiotics can be exported by the AcrAB-TolC efflux system. AcrB, in the inner membrane, binds antibiotics and transports them using the proton motive force, AcrA links AcrB to TolC, and TolC is the outer-membrane channel through which the drug leaves. Because it exports a wide range of antibiotics, this system reduces intracellular accumulation and contributes to multidrug resistance. The regulator MarA raises production of the efflux pump and also activates micF, a small RNA that reduces OmpF production, so it shifts the balance towards less drug entry and more drug exit. Understanding these barriers at the molecular level could guide the design of antibiotics that evade them or adjuvants that disable them. Accumulation alone is not enough, however: a drug must also reach and act on its target, either by killing the bacterium or by reducing its replication.
 
 ## Question
 

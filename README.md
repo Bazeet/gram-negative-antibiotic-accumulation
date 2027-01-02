@@ -29,6 +29,18 @@ about their roles?
 
 *To be added.*
 
+### Protein properties
+
+### OmpF vs OmpC alignment
+
+![OmpF vs OmpC identity, gaps scored as non-matches](ompf_ompc_identity.png)
+
+![OmpF vs OmpC identity, aligned positions only](ompf_ompc_identity_no_gaps.png)
+
 ## Limitations
 
-*To be added.*
+## files
+- `porin_efflux_analysis.ipynb`: the Colab notebook with all code and outputs
+
+## References
+[Biopython, BLOSUM62 and your MarA paper]
